@@ -1,70 +1,45 @@
-# Getting Started with Create React App
+# Study Buddy
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Study Buddy is a React web app for organizing your learning into **Subjects → Topics → Tasks**, tracking progress on a dashboard, planning revisions, and generating **AI summaries + flashcards** from your study content.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- **Subjects / Topics / Tasks**
+  - Persisted in browser **localStorage**
+  - Status tracking (Completed / Revision / Overdue, etc.)
+- **Dashboard**
+  - Stats + weekly productivity chart
+- **Revision Planner**
+  - Focus view for revision items
+- **AI Tools (OpenRouter)**
+  - Generate **Summary** and **Flashcards** from a Topic or Task’s `content`
+  - Clear in-UI error reporting (e.g., 401 invalid API key)
+- **Mobile friendly**
+  - Responsive UI + **bottom navigation** on mobile
 
-### `npm start`
+## Setup
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+```bash
+npm install
+npm start
+```
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Open `http://localhost:3000`.
 
-### `npm test`
+## Configure AI (OpenRouter)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Click the **⚙️** button in the top bar.
+- Paste your **OpenRouter API key** (should start with `sk-or-`), then save.
 
-### `npm run build`
+If you see **401 Unauthorized**, clear and re-save the key.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Build
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```bash
+npm run build
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Branding
 
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- App title: **Study Buddy** (`public/index.html`)
+- Icons: `public/study-buddy-logo.png` + `public/manifest.json`
